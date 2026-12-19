@@ -1,22 +1,23 @@
 name: personal_profile
-description: A new Flutter project.
+description: "My digital business card in Flutter: photo, title and one-tap links to my accounts."
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
 version: 1.0.0+1
 
 environment:
-  sdk: '>=2.18.0 <3.0.0'
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.2
+  cupertino_icons: ^2.0.0
   url_launcher: ^6.1.7
-  font_awesome_flutter: ^10.4.0
+  font_awesome_flutter: ^11.0.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
-  flutter_launcher_icons: ^0.13.1
+  flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
 flutter_launcher_icons:

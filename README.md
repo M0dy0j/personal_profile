@@ -1,16 +1,26 @@
-# personal_profile
+# Personal Profile
 
-A new Flutter project.
+My digital business card in Flutter: photo, title and one-tap links to my accounts.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Contact cards that open email, GitHub, Instagram and more
+- Links kept in one list, so adding a new one is one line
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter, url_launcher, font_awesome_flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Status
+
+Updated in December 2026 to Dart 3 and Flutter 3.50 (packages upgraded, analyzer errors fixed).
+
+---
+Made by [Mohammed Abu Joma](https://github.com/M0dy0j)
